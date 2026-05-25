@@ -1,0 +1,265 @@
+{
+  "summary": {
+    "total": 25,
+    "good_f1_gte_05": 24,
+    "ok_f1_gte_02": 0,
+    "bad_f1_lt_02": 1,
+    "avg_bleu": 0.6705,
+    "corpus_bleu": 0.7238,
+    "avg_precision": 0.83,
+    "avg_recall": 0.7953,
+    "avg_f1": 0.8004
+  },
+  "results": [
+    {
+      "id": 1,
+      "source": "Latvijas galvaspilseta ir Riga.",
+      "hypothesis": "Latvijas galvaspilsēta ir Rīga.",
+      "reference": "Latvijas galvaspilsēta ir Rīga.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 2,
+      "source": "Sodien ir loti skaists laiks arpa.",
+      "hypothesis": "Šodien ir loti skaists laiks ārā.",
+      "reference": "Šodien ir ļoti skaists laiks ārā.",
+      "bleu": 0.25406637407730737,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8
+    },
+    {
+      "id": 3,
+      "source": "Universitate macas daudz studentu.",
+      "hypothesis": "Universitātē mācās daudz studentu.",
+      "reference": "Universitātē mācās daudz studentu.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 4,
+      "source": "Programmaturas izstrade prasa precizitati un pacietibu.",
+      "hypothesis": "Programmatūras izstrāde prasa precizitāti un pacietību.",
+      "reference": "Programmatūras izstrāde prasa precizitāti un pacietību.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 5,
+      "source": "Saeimu priekssedetaja tiksies ar delegaciju.",
+      "hypothesis": "Saeimas priekšsēdētājs tiksies ar delegāciju.",
+      "reference": "Saeimas priekšsēdētāja tiksies ar delegāciju.",
+      "bleu": 0.28574404296988,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": 6,
+      "source": "Zinatnieki peta jaunas metodes slimbu arstesanai.",
+      "hypothesis": "Zinātnieki pēta jaunas metodes slimību ārstēšanai.",
+      "reference": "Zinātnieki pēta jaunas metodes slimību ārstēšanai.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 7,
+      "source": "Ekonomikas attistiba pagajusaja gada bija strauja.",
+      "hypothesis": "Ekonomikas attīstība pagājušajā gadā bija strauja.",
+      "reference": "Ekonomikas attīstība pagājušajā gadā bija strauja.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 8,
+      "source": "Datoru tehnologijas mainijusas musu ikdienas dzivi.",
+      "hypothesis": "Datoru tehnoloģijas mainījusi mūsu ikdienas dzīvi.",
+      "reference": "Datoru tehnoloģijas mainījušas mūsu ikdienas dzīvi.",
+      "bleu": 0.25406637407730737,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75
+    },
+    {
+      "id": 9,
+      "source": "Kulturas pasakumi piesaista daudz apmekletaju.",
+      "hypothesis": "Kultūras pasākumi piesaista daudzus apmeklētājus.",
+      "reference": "Kultūras pasākumi piesaista daudz apmeklētāju.",
+      "bleu": 0.26591479484724945,
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "f1": 0.5714285714285715
+    },
+    {
+      "id": 10,
+      "source": "Vakcinacija palīdz noverst daudzu slimbu izplatību.",
+      "hypothesis": "Vakcinācija palīdz novērst daudzu slimību izplatību.",
+      "reference": "Vakcinācija palīdz novērst daudzu slimību izplatību.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 11,
+      "source": "Sporta nodarbibas uzlabo veselibu un pasisajutu.",
+      "hypothesis": "Sporta nodarbošanās uzlabo veselību un pašsajūtu.",
+      "reference": "Sporta nodarbošanās uzlabo veselību un pašsajūtu.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 12,
+      "source": "Mans draugs ir loti foršs cilveks.",
+      "hypothesis": "Mans draugs ir ļoti foršs cilvēks.",
+      "reference": "Mans draugs ir ļoti foršs cilvēks.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 13,
+      "source": "Šodien esmu loti noguris no darba.",
+      "hypothesis": "Šodien esmu ļoti nogurīs no darba.",
+      "reference": "Šodien esmu ļoti noguris no darba.",
+      "bleu": 0.25406637407730737,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": 14,
+      "source": "Mans brotis spele gitaru loti labi.",
+      "hypothesis": "Mans brālis spēlē gitaru loti labi.",
+      "reference": "Mans brālis spēlē ģitāru ļoti labi.",
+      "bleu": 0.21711852081087685,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": 15,
+      "source": "Ģimenes briivdienas tika pavaditas pie juras.",
+      "hypothesis": "Ģimenes brīvdienas tika pavadītas pie jūras.",
+      "reference": "Ģimenes brīvdienas tika pavadītas pie jūras.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 16,
+      "source": "Latvijas daba ir dazada, to veido mezi, upes un jura.",
+      "hypothesis": "Latvijas daba ir dažāda, to veido meži, upes un jūra.",
+      "reference": "Latvijas daba ir dažāda, to veido meži, upes un jūra.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 17,
+      "source": "Jaunā autmagistrāle samazinas cela pavadito laiku.",
+      "hypothesis": "Jaunā autobūvniecības magistrāle samazinās ceļā pavadīto laiku.",
+      "reference": "Jaunā automaģistrāle samazinās ceļā pavadīto laiku.",
+      "bleu": 0.4347208719449914,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": 18,
+      "source": "Klimata parmainas rada nopietnas sekas visai planetai.",
+      "hypothesis": "Klimata pārmaiņas rada nopietnas sekas visai planētai.",
+      "reference": "Klimata pārmaiņas rada nopietnas sekas visai planētai.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 19,
+      "source": "Atjaunojama energija klust arvien pieejamaka un letaka.",
+      "hypothesis": "Atjaunojama enerģija kļūst arvien pieejamāka un lētāka.",
+      "reference": "Atjaunojamā enerģija kļūst arvien pieejamāka un lētāka.",
+      "bleu": 0.8091067115702212,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889
+    },
+    {
+      "id": 20,
+      "source": "Studentu stipendija tika pieskirta labakajiem.",
+      "hypothesis": "Studentu stipendija tika piešķirta labākajiem.",
+      "reference": "Studentu stipendija tika piešķirta labākajiem.",
+      "bleu": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": 21,
+      "source": "Šorit autobuss atkal nokavējas par desmit minutem.",
+      "hypothesis": "Šorīt autobuss atkal nokavējās par desmit minutēm.",
+      "reference": "Šorīt autobuss atkal nokavējās par desmit minūtēm.",
+      "bleu": 0.8091067115702212,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": 22,
+      "source": "Mans telefons atkal izladejies visliktakaja bridi.",
+      "hypothesis": "Mans telefons atkal izlādējies visliktākajā brīdī.",
+      "reference": "Mans telefons atkal izlādējies vissliktākajā brīdī.",
+      "bleu": 0.537284965911771,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": 23,
+      "source": "Vakars bija lielisks, speletam galda speles.",
+      "hypothesis": "Vakars bija lielisks, spēlētām galda spēles.",
+      "reference": "Vakars bija lielisks, spēlējām galda spēles.",
+      "bleu": 0.25406637407730737,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    },
+    {
+      "id": 24,
+      "source": "Esmu nervozs pirms ritdienas eksamena.",
+      "hypothesis": "Esmu nervozs pirms rītādienas eksāmena.",
+      "reference": "Esmu nervozs pirms rītdienas eksāmena.",
+      "bleu": 0.28574404296988,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    },
+    {
+      "id": 25,
+      "source": "Nakamnedel brauksu uz Rigu pie vecakiem.",
+      "hypothesis": "Nākamnedēļ brauksu uz Rigu pie vecākiem.",
+      "reference": "Nākamnedēļ braukšu uz Rīgu pie vecākiem.",
+      "bleu": 0.10266900960803409,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    }
+  ]
+}
